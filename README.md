@@ -2,7 +2,7 @@
 
 -   Born and living in Argentina.
 -   Software Engineer · @PwC AI services.
--   Pursuing a bachelor's degree in Information System - Graduated as a Programmer analyst.
+-   Pursuing a bachelor's degree in Information System - Graduated as a Programmer analyst ([see my progress](https://justmatias.github.io/licenciatura-sistemas/)).
 -   Python, mostly.
 -   Exploring AI (and being polite to them, just in case).
 
