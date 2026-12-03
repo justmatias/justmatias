@@ -1,7 +1,8 @@
-# Hi I´m Matias
+# Hi I'm Matias
 
 -   Born and living in Argentina.
--   Pursuing a bachelor's degree in artificial intelligence - Graduated as a Programmer analyst.
+-   Software Engineer · @PwC AI services.
+-   Pursuing a bachelor's degree in Information System - Graduated as a Programmer analyst.
 -   Python, mostly.
 -   Exploring AI (and being polite to them, just in case).
 
@@ -32,5 +33,4 @@ Git Config     47 mins         =========================   00.14 %
 
 <p>
 <a href="https://www.linkedin.com/in/matiagimenez"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://www.github.com/justmatias"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
